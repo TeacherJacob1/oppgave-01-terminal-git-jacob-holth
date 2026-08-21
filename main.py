@@ -1,1 +1,3 @@
 #dette er python
+
+# sdgarsgrasgrsag
